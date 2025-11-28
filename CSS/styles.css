@@ -1,0 +1,36 @@
+/* File: styles.css
+GUI Assignment: Adding jquery, tabs, and sliders to the multiplication table
+Aidan Javidpour, Aidan_Javidpour@student.uml.edu
+Copyright (c) 2025 by Aidan. All rights reserved. May be freely copied or
+excerpted for educational purposes with credit to the author.
+updated by AJ on November 27, 2025 at 10:00 PM */
+
+/* Change Header size */
+h2 {
+    font-size: 30px;
+}
+
+/* Align input and labels */
+.mb-3 {
+  display: flex;
+  align-items: center;
+}
+
+.mb-3 label {
+  width: 180px;
+  margin-right: 10px;
+  margin-bottom: 0;
+}
+
+.mb-3 input {
+  width: 250px;
+}
+
+body {
+    background-color: #f0e1cc;
+}
+
+#table-container {
+  overflow-x: auto;
+  max-width: 100%;
+}
